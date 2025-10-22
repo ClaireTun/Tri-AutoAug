@@ -1,4 +1,4 @@
-# Tri-AutoAug(ICRA2025)
+# Tri-AutoAug (ICRA2025)
 # Step 1
 Please refer to  [RoboBEV](https://github.com/Daniel-xsy/RoboBEV)  for Installation and Data Preparation
 # Step 2
